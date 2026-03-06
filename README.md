@@ -17,3 +17,10 @@ Es la parte visual de una aplicación. Lo que el usuario ve y usa (botones, pág
 
 Backend:
 Es la parte que procesa la información, conecta con bases de datos y ejecuta la lógica del sistema.
+
+## Tecnologías usadas
+
+- Java
+- Spring Boot
+- Git
+- GitHub
